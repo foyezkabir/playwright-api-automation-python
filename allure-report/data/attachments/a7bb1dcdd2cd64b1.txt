@@ -1,0 +1,2 @@
+2026-12-05 10:28:53,007 [INFO] Starting test: test_signup_invalid_email
+2026-12-05 10:29:03,693 [INFO] Finished test: test_signup_invalid_email

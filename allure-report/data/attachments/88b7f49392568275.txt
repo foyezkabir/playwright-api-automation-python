@@ -1,0 +1,2 @@
+2026-12-05 10:29:03,713 [INFO] Starting test: test_signup_name_validation_failures[ User-Leading space]
+2026-12-05 10:29:25,064 [INFO] Finished test: test_signup_name_validation_failures[ User-Leading space]

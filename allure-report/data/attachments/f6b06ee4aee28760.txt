@@ -1,0 +1,4 @@
+2026-12-05 10:29:57,350 [INFO] Starting test: test_signup_duplicate_email
+2026-12-05 10:30:18,208 [INFO] Finished test: test_signup_duplicate_email
+2026-12-05 10:30:19,216 [INFO] Starting test: test_signup_duplicate_email
+2026-12-05 10:30:39,623 [INFO] Finished test: test_signup_duplicate_email

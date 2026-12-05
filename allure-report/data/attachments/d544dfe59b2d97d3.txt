@@ -1,0 +1,2 @@
+2026-12-05 10:29:25,127 [INFO] Starting test: test_signup_email_public_domain[gmail.com]
+2026-12-05 10:29:35,702 [INFO] Finished test: test_signup_email_public_domain[gmail.com]

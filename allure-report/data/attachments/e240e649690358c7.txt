@@ -1,0 +1,2 @@
+2026-12-05 10:29:36,619 [INFO] Starting test: test_signup_email_public_domain[yahoo.com]
+2026-12-05 10:29:46,266 [INFO] Finished test: test_signup_email_public_domain[yahoo.com]

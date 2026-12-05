@@ -1,0 +1,2 @@
+2026-12-05 10:29:46,432 [INFO] Starting test: test_signup_password_complexity[Password!-Missing number]
+2026-12-05 10:29:46,882 [INFO] Finished test: test_signup_password_complexity[Password!-Missing number]
