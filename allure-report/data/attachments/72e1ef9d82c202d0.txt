@@ -1,0 +1,5 @@
+2026-12-11 17:56:10,387 [INFO] Creating API context with base URL: https://eks-dev-lb.shadhinlab.xyz
+2026-12-11 17:56:10,392 [INFO] Starting test: test_signup_success
+2026-12-11 17:56:11,460 [INFO] Finished test: test_signup_success
+2026-12-11 17:56:12,469 [INFO] Starting test: test_signup_success
+2026-12-11 17:56:13,292 [INFO] Finished test: test_signup_success
