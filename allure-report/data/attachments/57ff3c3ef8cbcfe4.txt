@@ -1,0 +1,2 @@
+2026-12-19 07:41:54,333 [INFO] Starting test: test_signup_name_validation_failures[User -Trailing space]
+2026-12-19 07:41:55,042 [INFO] Finished test: test_signup_name_validation_failures[User -Trailing space]
