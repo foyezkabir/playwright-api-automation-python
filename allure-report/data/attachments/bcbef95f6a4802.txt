@@ -1,0 +1,2 @@
+2026-12-26 08:29:25,736 [INFO] Starting test: test_signup_password_complexity[Password123-Missing special char]
+2026-12-26 08:29:26,025 [INFO] Finished test: test_signup_password_complexity[Password123-Missing special char]
