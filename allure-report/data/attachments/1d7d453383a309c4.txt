@@ -1,0 +1,2 @@
+2027-01-02 09:02:15,855 [INFO] Starting test: test_signup_name_validation_failures[@User-Starts with special char]
+2027-01-02 09:02:16,605 [INFO] Finished test: test_signup_name_validation_failures[@User-Starts with special char]

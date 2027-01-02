@@ -1,0 +1,2 @@
+2027-01-02 09:02:17,294 [INFO] Starting test: test_signup_email_public_domain[hotmail.com]
+2027-01-02 09:02:17,404 [INFO] Finished test: test_signup_email_public_domain[hotmail.com]

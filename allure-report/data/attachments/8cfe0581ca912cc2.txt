@@ -1,0 +1,2 @@
+2027-01-02 09:02:16,842 [INFO] Starting test: test_signup_password_complexity[PASSWORD123!-Missing lowercase]
+2027-01-02 09:02:17,131 [INFO] Finished test: test_signup_password_complexity[PASSWORD123!-Missing lowercase]

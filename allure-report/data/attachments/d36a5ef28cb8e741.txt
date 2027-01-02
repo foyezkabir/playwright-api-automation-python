@@ -1,0 +1,2 @@
+2027-01-02 09:02:15,934 [INFO] Starting test: test_signup_name_validation_failures[User123-Contains numbers]
+2027-01-02 09:02:16,648 [INFO] Finished test: test_signup_name_validation_failures[User123-Contains numbers]

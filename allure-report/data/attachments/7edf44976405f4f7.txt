@@ -1,0 +1,2 @@
+2027-01-02 09:02:15,842 [INFO] Starting test: test_signup_name_validation_failures[ User-Leading space]
+2027-01-02 09:02:16,525 [INFO] Finished test: test_signup_name_validation_failures[ User-Leading space]
